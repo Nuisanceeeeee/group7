@@ -1,0 +1,91 @@
+/* Global Page Defaults */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    line-height: 1.5;
+    color: #ffffff;                /* Changed to white text */
+    background-image: url("images/background.jpg");
+    background-size: cover;        /* Scales the image to fill the entire screen */
+    background-position: center;   /* Keeps the center of the image aligned */
+    background-repeat: no-repeat;  /* Prevents the image from tiling/repeating */
+    background-attachment: fixed;  /* Keeps the background still while you scroll */
+}
+
+.content-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Header / Intro Section */
+.hero-section {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.main-title {
+    font-size: 78px;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    font-size: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Main Sections */
+.topic-section {
+    text-align: left;
+    margin-bottom: 80px;
+}
+
+.section-title {
+    font-size: 78px;
+    margin-bottom: 40px;
+}
+
+/* Individual Items & Subheadings */
+.tech-item,
+.app-type {
+    margin-bottom: 40px;
+}
+
+.tech-logo {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.item-title {
+    font-size: 30px;
+    margin: 0 0 10px 0;
+}
+
+.body-text {
+    font-size: 20px;
+    margin: 0;
+}
+/* Group Members Footer */
+.members-section {
+    max-width: 1000px;
+    margin: 80px auto 0 auto;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    text-align: center;
+}
+
+.members-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.members-list {
+    list-style: none;   /* Removes default bullet points */
+    padding: 0;
+    margin: 0;
+    font-size: 22px;
+    line-height: 1.8;
+}
